@@ -1,0 +1,2 @@
+- **Ruby**: https://github.com/masone/twofishes-ruby
+- **Java**: https://github.com/FindTheRippleLtd/twofishes-client
